@@ -23,5 +23,5 @@ node v10.15.3
 npm v6.4.1
 ```
 
-※１．基本的に node v8 以降であれば動くかと思います（v12 も動作確認済み）
+※１．基本的に node v8 以降であれば動くかと思います（v12 も動作確認済み）  
 ※２．sass-loader を使用しているので node のバージョンを変えた場合は node-sass のリビルドnpm rebuild node-sassが必要になります。
